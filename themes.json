@@ -1,17 +1,29 @@
 {
   "format": 1,
-  "updated": "2026-12-04T16:11:03Z",
+  "updated": "2026-12-04T19:54:47Z",
   "tags": [
+    {
+      "tag": "classic",
+      "count": 1
+    },
+    {
+      "tag": "dashboard",
+      "count": 1
+    },
     {
       "tag": "experience",
       "count": 1
     },
     {
-      "tag": "new",
+      "tag": "green",
       "count": 1
     },
     {
-      "tag": "xbox",
+      "tag": "nxe",
+      "count": 1
+    },
+    {
+      "tag": "xbox 360",
       "count": 1
     }
   ],
@@ -20,25 +32,28 @@
     {
       "id": "nxe-2008",
       "name": "NXE (2008)",
-      "author": "Justin",
+      "author": "JustGillin",
       "owner": "JustGillin",
-      "version": "2",
-      "description": "A 2008 NXE Theme",
+      "version": "3",
+      "description": "A 2008 Style NXE Theme with custom sounds and icons",
       "tags": [
-        "new",
-        "xbox",
-        "experience"
+        "experience",
+        "nxe",
+        "xbox 360",
+        "classic",
+        "green",
+        "dashboard"
       ],
       "format": 2,
-      "minApp": "0.28.2",
+      "minApp": "0.29.0",
       "preview": "previews/nxe-2008.jpg",
-      "download": "https://github.com/JustGillin/omni360-themes/releases/download/nxe-2008-v2/nxe-2008.zip",
-      "size": 268351,
-      "sha256": "bcd081b9dff40964fe9d5bf5ceef1fc3549265419c4e14d8a2b04b34f9f87de7",
+      "download": "https://github.com/JustGillin/omni360-themes/releases/download/nxe-2008-v3/nxe-2008.zip",
+      "size": 1582072,
+      "sha256": "5cf74d88d9b868a70b724bc55b2324ba87b7267b74e191b2fa2dccabc5203f2e",
       "downloads": 2,
       "added": "2026-12-04",
       "updated": "2026-12-04",
-      "issue": 2
+      "issue": 3
     }
   ]
 }
