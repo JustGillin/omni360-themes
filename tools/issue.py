@@ -34,13 +34,15 @@ def fields(body):
     return out
 
 
-def zip_url(body):
-    answer = fields(body).get("your theme's zip", '') or body or ''
-    for url in re.findall(r'https://[^\s)\]>"]+', answer):
+def zip_urls(body):
+    """Every zip from GitHub anywhere in the issue, in order, each once. Anywhere, not only under its
+    heading: editing an issue can drop a new zip above it, next to the old one."""
+    out = []
+    for url in re.findall(r'https://[^\s)\]>"]+', body or ''):
         u = urllib.parse.urlparse(url)
-        if u.hostname in ALLOWED_HOSTS and url.lower().split('?')[0].endswith('.zip'):
-            return url
-    return None
+        if u.hostname in ALLOWED_HOSTS and url.lower().split('?')[0].endswith('.zip') and url not in out:
+            out.append(url)
+    return out
 
 
 class OnlyGitHub(urllib.request.HTTPRedirectHandler):
@@ -54,10 +56,16 @@ class OnlyGitHub(urllib.request.HTTPRedirectHandler):
 
 
 def fetch(path):
-    url = zip_url(os.environ.get('ISSUE_BODY', ''))
-    if url is None:
+    urls = zip_urls(os.environ.get('ISSUE_BODY', ''))
+    if not urls:
         print('No zip from GitHub in the issue: drag the .zip into "Your theme\'s zip".', file=sys.stderr)
         return 1
+    if len(urls) > 1:
+        # Which one is meant is the submitter's to say, not the check's to guess.
+        print('There are %d zips in this issue: edit it and delete the old one, so only the zip to check is '
+              'left.' % len(urls), file=sys.stderr)
+        return 1
+    url = urls[0]
     req = urllib.request.Request(url, headers={'User-Agent': 'omni360-themes-check'})
     token = os.environ.get('GITHUB_TOKEN')
     if token and urllib.parse.urlparse(url).hostname == 'github.com':

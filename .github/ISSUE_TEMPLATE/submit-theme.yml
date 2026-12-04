@@ -13,7 +13,7 @@ body:
     id: zip
     attributes:
       label: Your theme's zip
-      description: Drag the .zip into this box (20 MB at most). To fix something later, edit this issue and drag in the new zip.
+      description: Drag the .zip into this box (20 MB at most). To fix something later, edit this issue, delete the old zip's link and drag in the new zip in its place.
     validations:
       required: true
   - type: input
