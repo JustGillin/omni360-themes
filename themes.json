@@ -1,7 +1,27 @@
 {
   "format": 1,
-  "updated": null,
+  "updated": "2026-12-04T02:51:25Z",
   "tags": [],
   "featured": [],
-  "themes": []
+  "themes": [
+    {
+      "id": "gears-of-war",
+      "name": "Gears of War",
+      "author": "Justin",
+      "owner": "JustGillin",
+      "version": "1",
+      "description": "",
+      "tags": [],
+      "format": 2,
+      "minApp": "",
+      "preview": "previews/gears-of-war.jpg",
+      "download": "https://github.com/JustGillin/omni360-themes/releases/download/gears-of-war-v1/gears-of-war.zip",
+      "size": 351479,
+      "sha256": "bdfd50c5aac7b71344bde2f6f2181dfb1cc5a5b282f7dd0fcaee699b76512a96",
+      "downloads": 0,
+      "added": "2026-12-04",
+      "updated": "2026-12-04",
+      "issue": 1
+    }
+  ]
 }
