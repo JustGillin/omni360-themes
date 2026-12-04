@@ -1,7 +1,20 @@
 {
   "format": 1,
-  "updated": "2026-12-04T02:51:25Z",
-  "tags": [],
+  "updated": "2026-12-04T03:14:01Z",
+  "tags": [
+    {
+      "tag": "experience",
+      "count": 1
+    },
+    {
+      "tag": "new",
+      "count": 1
+    },
+    {
+      "tag": "xbox",
+      "count": 1
+    }
+  ],
   "featured": [],
   "themes": [
     {
@@ -22,6 +35,29 @@
       "added": "2026-12-04",
       "updated": "2026-12-04",
       "issue": 1
+    },
+    {
+      "id": "nxe-2008",
+      "name": "NXE (2008)",
+      "author": "Justin",
+      "owner": "JustGillin",
+      "version": "2",
+      "description": "A 2008 NXE Theme",
+      "tags": [
+        "new",
+        "xbox",
+        "experience"
+      ],
+      "format": 2,
+      "minApp": "0.28.2",
+      "preview": "previews/nxe-2008.jpg",
+      "download": "https://github.com/JustGillin/omni360-themes/releases/download/nxe-2008-v2/nxe-2008.zip",
+      "size": 268351,
+      "sha256": "bcd081b9dff40964fe9d5bf5ceef1fc3549265419c4e14d8a2b04b34f9f87de7",
+      "downloads": 0,
+      "added": "2026-12-04",
+      "updated": "2026-12-04",
+      "issue": 2
     }
   ]
 }
