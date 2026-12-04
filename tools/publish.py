@@ -115,8 +115,18 @@ def main():
         f.write(data)
     tag = result['tag']
     notes = 'By %s. Submitted in #%s.' % (meta['author'], args.issue)
-    subprocess.run(['gh', 'release', 'create', tag, zip_path, '--repo', ts.REPO, '--title',
-                    '%s %s' % (meta['name'], meta['version']), '--notes', notes], check=True)
+    # gh's own output goes to the log, not to stdout: stdout is this script's
+    # result, read as JSON. A Release left by a run that failed after making
+    # it gets this zip in place of its own, so publishing can simply run again.
+    exists = subprocess.run(['gh', 'release', 'view', tag, '--repo', ts.REPO], stdout=subprocess.DEVNULL,
+                            stderr=subprocess.DEVNULL).returncode == 0
+    if exists:
+        subprocess.run(['gh', 'release', 'upload', tag, zip_path, '--repo', ts.REPO, '--clobber'], check=True,
+                       stdout=sys.stderr)
+    else:
+        subprocess.run(['gh', 'release', 'create', tag, zip_path, '--repo', ts.REPO, '--title',
+                        '%s %s' % (meta['name'], meta['version']), '--notes', notes], check=True,
+                       stdout=sys.stderr)
 
     today = datetime.date.today().isoformat()
     new = {
