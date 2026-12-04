@@ -1,0 +1,42 @@
+name: Submit a theme
+description: Share an Omni360 theme in the Theme Store.
+title: "Theme: "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Make your theme on the console (**Edit Home**, then **Save as a theme**), copy its folder from
+        `Game\Themes\<name>` to your PC (over FTP), and zip it. Checks run as soon as you submit, and a bot
+        comments with the results. See the [README](../blob/main/README.md) for what a theme may have.
+  - type: textarea
+    id: zip
+    attributes:
+      label: Your theme's zip
+      description: Drag the .zip into this box (20 MB at most). To fix something later, edit this issue and drag in the new zip.
+    validations:
+      required: true
+  - type: input
+    id: update
+    attributes:
+      label: Updating a theme?
+      description: To update one of your themes already in the store, its id (e.g. `gears-of-war`). Raise `version:` in theme.txt too. Leave empty for a new theme.
+      placeholder: gears-of-war
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Before you submit
+      options:
+        - label: The pictures are mine, or fan art I'm sharing as fan art (game wallpapers and logos are fine).
+          required: true
+        - label: Any fonts are free to share (for example, SIL Open Font License).
+          required: true
+        - label: Nothing in it is adult, hateful, or meant to offend.
+          required: true
+        - label: I understand a theme can be taken down if a rights holder asks.
+          required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: Optional - credits for the art, what inspired it, anything the reviewer should know.

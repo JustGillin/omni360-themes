@@ -1,0 +1,4 @@
+pillow==13.0.0
+fonttools==4.69.1
+nudenet==3.4.2
+better-profanity==0.7.0

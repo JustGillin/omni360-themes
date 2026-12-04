@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: A problem with Omni360 itself
+    url: https://github.com/JustGillin/omni360/issues
+    about: Bugs and ideas for the app go to the Omni360 repo.
+  - name: Private takedown request
+    url: https://github.com/JustGillin/omni360-themes/blob/main/TAKEDOWN.md
+    about: How to ask for a theme to be removed if you'd rather not post publicly.

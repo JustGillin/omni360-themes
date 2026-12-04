@@ -1,0 +1,61 @@
+name: Check a submission
+
+on:
+  issues:
+    types: [opened, edited, reopened, closed]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: issue-${{ github.event.issue.number }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    if: >-
+      github.event.action != 'closed' &&
+      contains(github.event.issue.labels.*.name, 'submission') &&
+      !contains(github.event.issue.labels.*.name, 'published')
+    runs-on: ubuntu-latest
+    env:
+      # Someone else's text: only ever read from the environment.
+      ISSUE_BODY: ${{ github.event.issue.body }}
+      ISSUE_NUMBER: ${{ github.event.issue.number }}
+      SUBMITTER: ${{ github.event.issue.user.login }}
+      GITHUB_TOKEN: ${{ github.token }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: tools/requirements.txt
+      - run: pip install -r tools/requirements.txt
+      - name: Check the theme
+        run: bash tools/run_check.sh
+      - name: Pictures for the review
+        run: bash tools/push_review.sh
+      - name: Comment
+        run: |
+          python tools/issue.py comment work/report.json work/plan.json work/comment.md
+          bash tools/post_comment.sh work/comment.md
+      - name: Label
+        run: |
+          if python -c "import json,sys; r=json.load(open('work/report.json')); p=json.load(open('work/plan.json')) if open('work/plan.json').read().strip() else {}; sys.exit(0 if r['ok'] and p.get('ok') else 1)"; then
+            gh issue edit "$ISSUE_NUMBER" --add-label checks-passed --remove-label needs-changes
+          else
+            gh issue edit "$ISSUE_NUMBER" --add-label needs-changes --remove-label checks-passed
+          fi
+
+  tidy:
+    # A submission closed without publishing: its review pictures go.
+    if: github.event.action == 'closed' && contains(github.event.issue.labels.*.name, 'submission')
+    runs-on: ubuntu-latest
+    env:
+      ISSUE_NUMBER: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash tools/push_review.sh remove

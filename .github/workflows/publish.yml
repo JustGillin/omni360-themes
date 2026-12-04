@@ -1,0 +1,74 @@
+name: Publish on /approve
+
+on:
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    # Only the repo's owner, only on a submission, only "/approve".
+    if: >-
+      !github.event.issue.pull_request &&
+      contains(github.event.issue.labels.*.name, 'submission') &&
+      !contains(github.event.issue.labels.*.name, 'published') &&
+      startsWith(github.event.comment.body, '/approve') &&
+      github.event.comment.user.login == github.repository_owner
+    runs-on: ubuntu-latest
+    env:
+      ISSUE_BODY: ${{ github.event.issue.body }}
+      ISSUE_NUMBER: ${{ github.event.issue.number }}
+      SUBMITTER: ${{ github.event.issue.user.login }}
+      GITHUB_TOKEN: ${{ github.token }}
+      GH_TOKEN: ${{ github.token }}
+      NSFW: '0'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: tools/requirements.txt
+      - run: pip install -r tools/requirements.txt
+      - name: Check again
+        run: bash tools/run_check.sh
+      - name: Publish
+        id: publish
+        run: |
+          if ! python tools/publish.py --clean work/clean --report work/report.json --issue "$ISSUE_NUMBER" > work/published.json; then
+            cat work/published.json
+            python -c "import json; p=json.load(open('work/published.json')); print('Not published: ' + (p.get('error') or 'the checks did not pass.'))" > work/fail.md
+            gh issue comment "$ISSUE_NUMBER" --body-file work/fail.md
+            exit 1
+          fi
+          cat work/published.json
+      - name: Commit the index and preview
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          id="$(python -c "import json; print(json.load(open('work/published.json'))['id'])")"
+          git add themes.json previews
+          git commit -q -m "Publish $id (#$ISSUE_NUMBER)"
+          for i in 1 2 3; do git push -q && break; git pull -q --rebase; done
+      - name: Tell the submitter
+        run: |
+          python - <<'EOF'
+          import json
+          p = json.load(open('work/published.json'))
+          r = json.load(open('work/report.json'))['meta']
+          url = 'https://github.com/%s/releases/tag/%s' % (__import__('os').environ['GITHUB_REPOSITORY'], p['tag'])
+          what = 'updated' if p['update'] else 'in the Theme Store'
+          open('work/done.md', 'w').write('🎉 **%s %s** is %s as `%s`. [Release](%s)\n' % (r['name'], r['version'], what, p['id'], url))
+          EOF
+          gh issue comment "$ISSUE_NUMBER" --body-file work/done.md
+          gh issue edit "$ISSUE_NUMBER" --add-label published --remove-label checks-passed
+          gh issue close "$ISSUE_NUMBER" --reason completed
+      - name: Review pictures no longer needed
+        run: bash tools/push_review.sh remove
