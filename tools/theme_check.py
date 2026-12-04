@@ -36,7 +36,9 @@ SOUND_MAX_SECONDS = 10.0
 IMAGE_EXT = {'.jpg', '.jpeg', '.png'}
 NSFW_CLASSES = {'FEMALE_BREAST_EXPOSED', 'FEMALE_GENITALIA_EXPOSED', 'MALE_GENITALIA_EXPOSED', 'ANUS_EXPOSED',
                 'BUTTOCKS_EXPOSED'}
-NSFW_SCORE = 0.45
+# A flag for the reviewer, not a verdict: 0.45 flagged the shaded Xbox 360 orb
+# as "buttocks" (52%) on issue #2.
+NSFW_SCORE = 0.6
 
 Image.MAX_IMAGE_PIXELS = 40_000_000
 
@@ -444,7 +446,12 @@ def check_theme(files, args, report):
             detector = NudeDetector()
             for (label, img), (_, fname) in zip(images, report.review):
                 full = os.path.join(args.review, 'scan-' + fname)
-                img.convert('RGB').save(full, 'JPEG', quality=92)
+                # Transparent parts on mid-grey, not black: a cut-out logo on
+                # black reads to the detector as a shaded body.
+                scan = img.convert('RGBA')
+                flat = Image.new('RGB', scan.size, (128, 128, 128))
+                flat.paste(scan, mask=scan.split()[3])
+                flat.save(full, 'JPEG', quality=92)
                 hits = [d for d in detector.detect(full) if d['class'] in NSFW_CLASSES and d['score'] >= NSFW_SCORE]
                 os.remove(full)
                 if hits:
