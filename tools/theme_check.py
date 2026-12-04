@@ -409,6 +409,13 @@ def check_theme(files, args, report):
         lines.append('%s: %s' % (k, look_map.get(k, v)))
     out_files['theme.txt'] = ('\r\n'.join(lines) + '\r\n').encode('utf-8')
 
+    # The console's drive (FATX) holds names of 42 characters at most, and its
+    # unzip leaves longer ones out - so a theme would arrive without them.
+    for rel in sorted(out_files):
+        for part in rel.split('/'):
+            if len(part) > 42:
+                report.errors.append('"%s" is %d characters long; the Xbox only takes names up to 42. Rename it.'
+                                     % (part, len(part)))
     total = sum(len(v) for v in out_files.values())
     if total > MAX_ZIP:
         report.errors.append('The cleaned theme is over %d MB.' % (MAX_ZIP // (1024 * 1024)))
