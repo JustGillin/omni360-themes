@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-04T19:54:47Z",
+  "updated": "2026-12-05T15:41:33Z",
   "tags": [
     {
       "tag": "classic",
@@ -50,7 +50,7 @@
       "download": "https://github.com/JustGillin/omni360-themes/releases/download/nxe-2008-v3/nxe-2008.zip",
       "size": 1582072,
       "sha256": "5cf74d88d9b868a70b724bc55b2324ba87b7267b74e191b2fa2dccabc5203f2e",
-      "downloads": 2,
+      "downloads": 63,
       "added": "2026-12-04",
       "updated": "2026-12-04",
       "issue": 3
