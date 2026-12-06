@@ -1,9 +1,17 @@
 {
   "format": 1,
-  "updated": "2026-12-05T15:41:33Z",
+  "updated": "2026-12-06T14:20:27Z",
   "tags": [
     {
       "tag": "classic",
+      "count": 1
+    },
+    {
+      "tag": "custom font",
+      "count": 1
+    },
+    {
+      "tag": "custom sounds",
       "count": 1
     },
     {
@@ -19,7 +27,27 @@
       "count": 1
     },
     {
+      "tag": "minimal",
+      "count": 1
+    },
+    {
       "tag": "nxe",
+      "count": 1
+    },
+    {
+      "tag": "playstation",
+      "count": 1
+    },
+    {
+      "tag": "playstation 5",
+      "count": 1
+    },
+    {
+      "tag": "ps5",
+      "count": 1
+    },
+    {
+      "tag": "sony",
       "count": 1
     },
     {
@@ -54,6 +82,33 @@
       "added": "2026-12-04",
       "updated": "2026-12-04",
       "issue": 3
+    },
+    {
+      "id": "pssense",
+      "name": "PSSense",
+      "author": "Razgriz",
+      "owner": "GabrielHSL",
+      "version": "1",
+      "description": "A PlayStation 5 inspired theme featuring the floating top carousel, hero backdrop, and bottom quick-access tiles. Includes custom typography and a complete PS5 system sound pack.",
+      "tags": [
+        "ps5",
+        "playstation",
+        "playstation 5",
+        "sony",
+        "minimal",
+        "custom sounds",
+        "custom font"
+      ],
+      "format": 2,
+      "minApp": "0.30.0",
+      "preview": "previews/pssense.jpg",
+      "download": "https://github.com/JustGillin/omni360-themes/releases/download/pssense-v1/pssense.zip",
+      "size": 2018986,
+      "sha256": "365029ec80df8dbbedf57b6e87c22ef79e1c170e2fa790b658397497a6d01b2e",
+      "downloads": 0,
+      "added": "2026-12-06",
+      "updated": "2026-12-06",
+      "issue": 4
     }
   ]
 }
