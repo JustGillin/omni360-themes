@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-06T15:44:03Z",
+  "updated": "2026-12-07T19:43:16Z",
   "tags": [
     {
       "tag": "classic",
@@ -78,7 +78,7 @@
       "download": "https://github.com/JustGillin/omni360-themes/releases/download/nxe-2008-v3/nxe-2008.zip",
       "size": 1582072,
       "sha256": "5cf74d88d9b868a70b724bc55b2324ba87b7267b74e191b2fa2dccabc5203f2e",
-      "downloads": 110,
+      "downloads": 132,
       "added": "2026-12-04",
       "updated": "2026-12-04",
       "issue": 3
@@ -105,7 +105,7 @@
       "download": "https://github.com/JustGillin/omni360-themes/releases/download/pssense-v1/pssense.zip",
       "size": 2018986,
       "sha256": "365029ec80df8dbbedf57b6e87c22ef79e1c170e2fa790b658397497a6d01b2e",
-      "downloads": 5,
+      "downloads": 53,
       "added": "2026-12-06",
       "updated": "2026-12-06",
       "issue": 4
