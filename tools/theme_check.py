@@ -355,27 +355,32 @@ def check_theme(files, args, report):
             if check_wav(files[k], 'Sounds\\%s\\%s' % (s, base), report):
                 out_files['Sounds/%s/%s' % (s, stem.lower() + '.wav')] = files[k]
 
-    # Buttons, icons and the image widget's pictures: PNG/JPEG, 512 px at most.
-    for folder, key, builtins in (('Buttons', 'home-buttons', ts.BUILTIN_BUTTONS),
-                                  ('Icons', 'home-icons', ts.BUILTIN_ICONS),
-                                  ('Images', 'home-image-file', set())):
+    # Buttons, icons and the image widgets' pictures: PNG/JPEG, 512 px at most.
+    # Each image widget has its own picture: home-image-file for the first,
+    # home-image-2-file, home-image-3-file... for its copies.
+    image_keys = sorted(k for k in look_map if ts.IMAGE_FILE_KEY.match(k))
+    for folder, keys_using, builtins in (('Buttons', ['home-buttons'], ts.BUILTIN_BUTTONS),
+                                         ('Icons', ['home-icons'], ts.BUILTIN_ICONS),
+                                         ('Images', image_keys, set())):
         keys = set(k for k in files if k.lower().startswith(folder.lower() + '/') and k.count('/') == 1 and
                    posixpath.splitext(k)[1].lower() in IMAGE_EXT)
-        value = look_map.get(key, '')
-        if value and value.lower() not in builtins:
-            k = take(folder, value)
-            if k is None:
-                report.errors.append('theme.txt uses "%s" for %s, which isn\'t in %s\\.' % (value, key, folder))
-            else:
-                keys.add(k)
+        for key in keys_using:
+            value = look_map.get(key, '')
+            if value and value.lower() not in builtins:
+                k = take(folder, value)
+                if k is None:
+                    report.errors.append('theme.txt uses "%s" for %s, which isn\'t in %s\\.' % (value, key, folder))
+                else:
+                    keys.add(k)
         for k in sorted(keys):
             consumed.add(k)
             base = posixpath.basename(k)
             data, img = clean_image(files[k], SMALL_MAX, SMALL_MAX, False, folder + '\\' + base, report)
             if data is not None:
                 name_out = posixpath.splitext(base)[0] + '.png'
-                if name_out != base and value == base:
-                    look_map[key] = name_out
+                for key in keys_using:
+                    if name_out != base and look_map.get(key) == base:
+                        look_map[key] = name_out
                 out_files['%s/%s' % (folder, name_out)] = data
                 images.append(('%s: %s' % (folder[:-1] if folder != 'Images' else 'Image', base), img))
 

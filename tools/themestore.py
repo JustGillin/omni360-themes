@@ -15,6 +15,8 @@ HEADER_KEYS = ['format', 'name', 'author', 'version', 'description', 'tags', 'mi
 # The look: what Omni360's IsLookSetting takes, by prefix.
 LOOK_PREFIXES = ['theme', 'accent', 'carousel-', 'home-', 'colors', 'tile-style', 'case-banner', 'font',
                  'wallpaper']
+# An image widget's picture: the first's, or a copy's (home-image-2-file...).
+IMAGE_FILE_KEY = re.compile(r'^home-image(-[0-9]+)?-file$')
 # Never in a published theme: the console's own record of where it came from,
 # and settings that are the person's, not the theme's.
 DROP_KEYS = {'home-view', 'theme-name', 'theme-folder', 'store-id', 'store-version'}
