@@ -1,9 +1,13 @@
 {
   "format": 1,
-  "updated": "2026-12-10T17:27:41Z",
+  "updated": "2026-12-10T17:33:19Z",
   "tags": [
     {
       "tag": "green",
+      "count": 2
+    },
+    {
+      "tag": "minimal",
       "count": 2
     },
     {
@@ -23,6 +27,10 @@
       "count": 1
     },
     {
+      "tag": "dark",
+      "count": 1
+    },
+    {
       "tag": "dashboard",
       "count": 1
     },
@@ -39,7 +47,7 @@
       "count": 1
     },
     {
-      "tag": "minimal",
+      "tag": "modern",
       "count": 1
     },
     {
@@ -64,6 +72,10 @@
     },
     {
       "tag": "sony",
+      "count": 1
+    },
+    {
+      "tag": "xbox series",
       "count": 1
     }
   ],
@@ -165,6 +177,30 @@
       "added": "2026-12-06",
       "updated": "2026-12-06",
       "issue": 4
+    },
+    {
+      "id": "series-x-s",
+      "name": "Series X|S",
+      "author": "JustGillin",
+      "owner": "JustGillin",
+      "version": "1",
+      "description": "The Xbox Series X|S look: dark and minimal, with your games' art behind Home and the Series sounds.",
+      "tags": [
+        "dark",
+        "minimal",
+        "xbox series",
+        "modern"
+      ],
+      "format": 2,
+      "minApp": "0.33.0",
+      "preview": "previews/series-x-s.jpg",
+      "download": "https://github.com/JustGillin/omni360-themes/releases/download/series-x-s-v1/series-x-s.zip",
+      "size": 335299,
+      "sha256": "20ec3c3334bf1ddc31d253a810e64661692c0cebe5b97412708e0f5917f9ef2c",
+      "downloads": 0,
+      "added": "2026-12-10",
+      "updated": "2026-12-10",
+      "issue": 7
     }
   ]
 }
