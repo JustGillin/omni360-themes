@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-09T21:09:35Z",
+  "updated": "2026-12-10T17:26:22Z",
   "tags": [
     {
       "tag": "classic",
@@ -57,6 +57,25 @@
   ],
   "featured": [],
   "themes": [
+    {
+      "id": "averege-theme",
+      "name": "averege theme",
+      "author": "Luka78809812",
+      "owner": "luka78880",
+      "version": "1",
+      "description": "",
+      "tags": [],
+      "format": 2,
+      "minApp": "0.32.0",
+      "preview": "previews/averege-theme.jpg",
+      "download": "https://github.com/JustGillin/omni360-themes/releases/download/averege-theme-v1/averege-theme.zip",
+      "size": 288297,
+      "sha256": "82f5ffb08829908741f0d5a6a1f1075907f874bfa8a9c8c14c7e0a10a65ec7de",
+      "downloads": 0,
+      "added": "2026-12-10",
+      "updated": "2026-12-10",
+      "issue": 5
+    },
     {
       "id": "nxe-2008",
       "name": "NXE (2008)",
