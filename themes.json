@@ -1,7 +1,15 @@
 {
   "format": 1,
-  "updated": "2026-12-10T17:26:22Z",
+  "updated": "2026-12-10T17:27:41Z",
   "tags": [
+    {
+      "tag": "green",
+      "count": 2
+    },
+    {
+      "tag": "xbox 360",
+      "count": 2
+    },
     {
       "tag": "classic",
       "count": 1
@@ -23,7 +31,11 @@
       "count": 1
     },
     {
-      "tag": "green",
+      "tag": "light",
+      "count": 1
+    },
+    {
+      "tag": "metro",
       "count": 1
     },
     {
@@ -47,11 +59,11 @@
       "count": 1
     },
     {
-      "tag": "sony",
+      "tag": "retro",
       "count": 1
     },
     {
-      "tag": "xbox 360",
+      "tag": "sony",
       "count": 1
     }
   ],
@@ -75,6 +87,31 @@
       "added": "2026-12-10",
       "updated": "2026-12-10",
       "issue": 5
+    },
+    {
+      "id": "metro",
+      "name": "Metro",
+      "author": "JustGillin",
+      "owner": "JustGillin",
+      "version": "1",
+      "description": "The Xbox 360's Metro dashboard: big green tiles on light grey, with its sounds.",
+      "tags": [
+        "green",
+        "light",
+        "metro",
+        "xbox 360",
+        "retro"
+      ],
+      "format": 2,
+      "minApp": "0.33.0",
+      "preview": "previews/metro.jpg",
+      "download": "https://github.com/JustGillin/omni360-themes/releases/download/metro-v1/metro.zip",
+      "size": 797545,
+      "sha256": "9548cd59341996625f0d6ff0d0c13f224cd17dd7f47ddd213a33fd44c1834dfe",
+      "downloads": 0,
+      "added": "2026-12-10",
+      "updated": "2026-12-10",
+      "issue": 6
     },
     {
       "id": "nxe-2008",
