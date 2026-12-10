@@ -25,7 +25,12 @@ jobs:
       THEME_ID: ${{ inputs.id }}
       REASON: ${{ inputs.reason }}
     steps:
+      # main as it is now, not as it was when this run was asked for: runs in
+      # the publish group wait their turn, and one that started from the old
+      # main would undo the run before it in themes.json (#7, 2026-12-10).
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
