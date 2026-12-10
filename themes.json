@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-10T17:33:19Z",
+  "updated": "2026-12-10T17:53:07Z",
   "tags": [
     {
       "tag": "green",
@@ -81,6 +81,25 @@
   ],
   "featured": [],
   "themes": [
+    {
+      "id": "aurora",
+      "name": "Aurora",
+      "author": "Justin",
+      "owner": "JustGillin",
+      "version": "1",
+      "description": "",
+      "tags": [],
+      "format": 2,
+      "minApp": "0.33.0",
+      "preview": "previews/aurora.jpg",
+      "download": "https://github.com/JustGillin/omni360-themes/releases/download/aurora-v1/aurora.zip",
+      "size": 51478,
+      "sha256": "b716bbaf08c97b34147259b86f033b1dbcc47feb73613c6a5c0c46fdf2abbfb0",
+      "downloads": 0,
+      "added": "2026-12-10",
+      "updated": "2026-12-10",
+      "issue": 8
+    },
     {
       "id": "averege-theme",
       "name": "averege theme",
