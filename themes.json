@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-10T22:53:05Z",
+  "updated": "2026-12-11T23:38:02Z",
   "tags": [
     {
       "tag": "green",
@@ -95,7 +95,7 @@
       "download": "https://github.com/JustGillin/omni360-themes/releases/download/aurora-v1/aurora.zip",
       "size": 51483,
       "sha256": "5f919b867a6119a0d1270ec3cb78e093da6471d416f789ac2a80a319bfd10fc1",
-      "downloads": 17,
+      "downloads": 47,
       "added": "2026-12-10",
       "updated": "2026-12-10",
       "issue": 8
@@ -114,7 +114,7 @@
       "download": "https://github.com/JustGillin/omni360-themes/releases/download/averege-theme-v1/averege-theme.zip",
       "size": 288297,
       "sha256": "82f5ffb08829908741f0d5a6a1f1075907f874bfa8a9c8c14c7e0a10a65ec7de",
-      "downloads": 11,
+      "downloads": 30,
       "added": "2026-12-10",
       "updated": "2026-12-10",
       "issue": 5
@@ -139,7 +139,7 @@
       "download": "https://github.com/JustGillin/omni360-themes/releases/download/metro-v1/metro.zip",
       "size": 797545,
       "sha256": "9548cd59341996625f0d6ff0d0c13f224cd17dd7f47ddd213a33fd44c1834dfe",
-      "downloads": 31,
+      "downloads": 77,
       "added": "2026-12-10",
       "updated": "2026-12-10",
       "issue": 6
@@ -165,7 +165,7 @@
       "download": "https://github.com/JustGillin/omni360-themes/releases/download/nxe-2008-v3/nxe-2008.zip",
       "size": 1582072,
       "sha256": "5cf74d88d9b868a70b724bc55b2324ba87b7267b74e191b2fa2dccabc5203f2e",
-      "downloads": 201,
+      "downloads": 223,
       "added": "2026-12-04",
       "updated": "2026-12-04",
       "issue": 3
@@ -192,7 +192,7 @@
       "download": "https://github.com/JustGillin/omni360-themes/releases/download/pssense-v1/pssense.zip",
       "size": 2018986,
       "sha256": "365029ec80df8dbbedf57b6e87c22ef79e1c170e2fa790b658397497a6d01b2e",
-      "downloads": 175,
+      "downloads": 217,
       "added": "2026-12-06",
       "updated": "2026-12-06",
       "issue": 4
@@ -216,7 +216,7 @@
       "download": "https://github.com/JustGillin/omni360-themes/releases/download/series-x-s-v1/series-x-s.zip",
       "size": 335299,
       "sha256": "20ec3c3334bf1ddc31d253a810e64661692c0cebe5b97412708e0f5917f9ef2c",
-      "downloads": 28,
+      "downloads": 89,
       "added": "2026-12-10",
       "updated": "2026-12-10",
       "issue": 7
