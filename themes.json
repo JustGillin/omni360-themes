@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-12T03:17:20Z",
+  "updated": "2026-12-12T03:26:19Z",
   "tags": [
     {
       "tag": "green",
@@ -118,6 +118,25 @@
       "added": "2026-12-10",
       "updated": "2026-12-10",
       "issue": 5
+    },
+    {
+      "id": "in-this-moment",
+      "name": "In This Moment",
+      "author": "keegan",
+      "owner": "kuamez",
+      "version": "1",
+      "description": "",
+      "tags": [],
+      "format": 2,
+      "minApp": "0.33.0",
+      "preview": "previews/in-this-moment.jpg",
+      "download": "https://github.com/JustGillin/omni360-themes/releases/download/in-this-moment-v1/in-this-moment.zip",
+      "size": 298888,
+      "sha256": "62a11f36c274e5162b9a6767b365ee0a3f5863b58019a7a2b065e4028ee09e05",
+      "downloads": 0,
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "issue": 9
     },
     {
       "id": "metro",
