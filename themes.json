@@ -1,13 +1,29 @@
 {
   "format": 1,
-  "updated": "2026-12-15T01:55:04Z",
+  "updated": "2026-12-15T03:03:40Z",
   "tags": [
+    {
+      "tag": "minimal",
+      "count": 3
+    },
+    {
+      "tag": "custom font",
+      "count": 2
+    },
+    {
+      "tag": "custom sounds",
+      "count": 2
+    },
+    {
+      "tag": "dark",
+      "count": 2
+    },
     {
       "tag": "green",
       "count": 2
     },
     {
-      "tag": "minimal",
+      "tag": "modern",
       "count": 2
     },
     {
@@ -15,19 +31,15 @@
       "count": 2
     },
     {
+      "tag": "big picture",
+      "count": 1
+    },
+    {
+      "tag": "blue",
+      "count": 1
+    },
+    {
       "tag": "classic",
-      "count": 1
-    },
-    {
-      "tag": "custom font",
-      "count": 1
-    },
-    {
-      "tag": "custom sounds",
-      "count": 1
-    },
-    {
-      "tag": "dark",
       "count": 1
     },
     {
@@ -47,11 +59,15 @@
       "count": 1
     },
     {
-      "tag": "modern",
+      "tag": "navy",
       "count": 1
     },
     {
       "tag": "nxe",
+      "count": 1
+    },
+    {
+      "tag": "pc",
       "count": 1
     },
     {
@@ -72,6 +88,10 @@
     },
     {
       "tag": "sony",
+      "count": 1
+    },
+    {
+      "tag": "steam",
       "count": 1
     },
     {
@@ -239,6 +259,36 @@
       "added": "2026-12-10",
       "updated": "2026-12-10",
       "issue": 7
+    },
+    {
+      "id": "vapour-big-picture",
+      "name": "Vapour Big Picture",
+      "author": "Mircea182",
+      "owner": "Mircea182",
+      "version": "1",
+      "description": "Steam navy and sky blue: each game's art fills the screen behind its name, details and description, above a shelf of covers. Inspired by Steam's Big Picture; not affiliated with Valve.",
+      "tags": [
+        "dark",
+        "blue",
+        "navy",
+        "minimal",
+        "modern",
+        "steam",
+        "big picture",
+        "pc",
+        "custom sounds",
+        "custom font"
+      ],
+      "format": 2,
+      "minApp": "0.36.0",
+      "preview": "previews/vapour-big-picture.jpg",
+      "download": "https://github.com/JustGillin/omni360-themes/releases/download/vapour-big-picture-v1/vapour-big-picture.zip",
+      "size": 667853,
+      "sha256": "7cfe04e71e21c5c0b18d9eab43a9879818331cd7c3afd80847b38c3ad376d34d",
+      "downloads": 0,
+      "added": "2026-12-15",
+      "updated": "2026-12-15",
+      "issue": 13
     }
   ]
 }
