@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-15T03:03:40Z",
+  "updated": "2026-12-16T02:23:50Z",
   "tags": [
     {
       "tag": "minimal",
@@ -115,7 +115,7 @@
       "download": "https://github.com/JustGillin/omni360-themes/releases/download/aurora-v1/aurora.zip",
       "size": 51483,
       "sha256": "5f919b867a6119a0d1270ec3cb78e093da6471d416f789ac2a80a319bfd10fc1",
-      "downloads": 141,
+      "downloads": 157,
       "added": "2026-12-10",
       "updated": "2026-12-10",
       "issue": 8
@@ -134,7 +134,7 @@
       "download": "https://github.com/JustGillin/omni360-themes/releases/download/averege-theme-v1/averege-theme.zip",
       "size": 288297,
       "sha256": "82f5ffb08829908741f0d5a6a1f1075907f874bfa8a9c8c14c7e0a10a65ec7de",
-      "downloads": 96,
+      "downloads": 103,
       "added": "2026-12-10",
       "updated": "2026-12-10",
       "issue": 5
@@ -153,7 +153,7 @@
       "download": "https://github.com/JustGillin/omni360-themes/releases/download/in-this-moment-v1/in-this-moment.zip",
       "size": 298888,
       "sha256": "62a11f36c274e5162b9a6767b365ee0a3f5863b58019a7a2b065e4028ee09e05",
-      "downloads": 78,
+      "downloads": 81,
       "added": "2026-12-12",
       "updated": "2026-12-12",
       "issue": 9
@@ -178,7 +178,7 @@
       "download": "https://github.com/JustGillin/omni360-themes/releases/download/metro-v1/metro.zip",
       "size": 797545,
       "sha256": "9548cd59341996625f0d6ff0d0c13f224cd17dd7f47ddd213a33fd44c1834dfe",
-      "downloads": 204,
+      "downloads": 223,
       "added": "2026-12-10",
       "updated": "2026-12-10",
       "issue": 6
@@ -204,7 +204,7 @@
       "download": "https://github.com/JustGillin/omni360-themes/releases/download/nxe-2008-v3/nxe-2008.zip",
       "size": 1582072,
       "sha256": "5cf74d88d9b868a70b724bc55b2324ba87b7267b74e191b2fa2dccabc5203f2e",
-      "downloads": 319,
+      "downloads": 337,
       "added": "2026-12-04",
       "updated": "2026-12-04",
       "issue": 3
@@ -231,7 +231,7 @@
       "download": "https://github.com/JustGillin/omni360-themes/releases/download/pssense-v3/pssense.zip",
       "size": 2057393,
       "sha256": "76cfeecfdd5dfcace8da25db9f4b6ee8f7c29d910370d7e3aa1deb469f31f7f0",
-      "downloads": 411,
+      "downloads": 464,
       "added": "2026-12-06",
       "updated": "2026-12-14",
       "issue": 12
@@ -255,7 +255,7 @@
       "download": "https://github.com/JustGillin/omni360-themes/releases/download/series-x-s-v1/series-x-s.zip",
       "size": 335299,
       "sha256": "20ec3c3334bf1ddc31d253a810e64661692c0cebe5b97412708e0f5917f9ef2c",
-      "downloads": 271,
+      "downloads": 303,
       "added": "2026-12-10",
       "updated": "2026-12-10",
       "issue": 7
@@ -285,7 +285,7 @@
       "download": "https://github.com/JustGillin/omni360-themes/releases/download/vapour-big-picture-v1/vapour-big-picture.zip",
       "size": 667853,
       "sha256": "7cfe04e71e21c5c0b18d9eab43a9879818331cd7c3afd80847b38c3ad376d34d",
-      "downloads": 0,
+      "downloads": 47,
       "added": "2026-12-15",
       "updated": "2026-12-15",
       "issue": 13
