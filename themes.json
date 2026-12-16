@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-16T17:18:38Z",
+  "updated": "2026-12-16T21:49:06Z",
   "tags": [
     {
       "tag": "minimal",
@@ -39,7 +39,15 @@
       "count": 1
     },
     {
+      "tag": "carousel",
+      "count": 1
+    },
+    {
       "tag": "classic",
+      "count": 1
+    },
+    {
+      "tag": "console-ui",
       "count": 1
     },
     {
@@ -51,6 +59,10 @@
       "count": 1
     },
     {
+      "tag": "gaming",
+      "count": 1
+    },
+    {
       "tag": "light",
       "count": 1
     },
@@ -59,7 +71,19 @@
       "count": 1
     },
     {
+      "tag": "minimalist",
+      "count": 1
+    },
+    {
       "tag": "navy",
+      "count": 1
+    },
+    {
+      "tag": "nintendo",
+      "count": 1
+    },
+    {
+      "tag": "nintendo-switch",
       "count": 1
     },
     {
@@ -91,7 +115,15 @@
       "count": 1
     },
     {
+      "tag": "sound-effects",
+      "count": 1
+    },
+    {
       "tag": "steam",
+      "count": 1
+    },
+    {
+      "tag": "switch-ui",
       "count": 1
     },
     {
@@ -138,6 +170,34 @@
       "added": "2026-12-10",
       "updated": "2026-12-10",
       "issue": 5
+    },
+    {
+      "id": "bnswitch",
+      "name": "BNSwitch",
+      "author": "Razgriz G99",
+      "owner": "GabrielHSL",
+      "version": "1",
+      "description": "A Nintendo Switch-inspired theme featuring large carousel covers, colorful rounded icons on the bottom bar, and subtle interface sounds that mimic the console's iconic clicks.",
+      "tags": [
+        "nintendo-switch",
+        "switch-ui",
+        "nintendo",
+        "console-ui",
+        "gaming",
+        "minimalist",
+        "carousel",
+        "sound-effects"
+      ],
+      "format": 2,
+      "minApp": "0.38.0",
+      "preview": "previews/bnswitch.jpg",
+      "download": "https://github.com/JustGillin/omni360-themes/releases/download/bnswitch-v1/bnswitch.zip",
+      "size": 2092693,
+      "sha256": "23d38cba1d078525c53f801765fef6bddff5a1f68250cad6e0d1fffd62f31633",
+      "downloads": 0,
+      "added": "2026-12-16",
+      "updated": "2026-12-16",
+      "issue": 15
     },
     {
       "id": "in-this-moment",
