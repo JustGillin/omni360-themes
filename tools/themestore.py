@@ -10,6 +10,32 @@ PREVIEWS = os.path.join(ROOT, 'previews')
 REPO = os.environ.get('GITHUB_REPOSITORY', 'JustGillin/omni360-themes')
 INDEX_FORMAT = 1
 
+# The store's categories - each theme is in one: its id in the index, and its
+# name on the submit form and the console. The console shows a row for each
+# that has a theme, in this order.
+CATEGORIES = [('dashboards', 'Dashboards'), ('games', 'Games'), ('films-tv', 'Films and TV'),
+              ('music', 'Music'), ('anime', 'Anime'), ('art', 'Art and colour'), ('other', 'Other')]
+
+
+def category_id(text):
+    """A category's id, from its id or its name on the form; None if it isn't one."""
+    t = (text or '').strip().lower()
+    for cid, name in CATEGORIES:
+        if t in (cid, name.lower()):
+            return cid
+    return None
+
+
+# What a theme brings of its own, by the folder it's in: the console's filters.
+PARTS = [('sounds', 'sounds/'), ('font', 'fonts/'), ('icons', 'icons/'), ('buttons', 'buttons/'),
+         ('wallpaper', 'wallpapers/'), ('pictures', 'images/')]
+
+
+def theme_parts(paths):
+    """A theme's "has" from its files' paths, relative to its folder or under one top folder."""
+    lower = ['/' + p.replace('\\', '/').lower() for p in paths]
+    return [part for part, folder in PARTS if any('/' + folder in p for p in lower)]
+
 # theme.txt's own lines, before the look.
 HEADER_KEYS = ['format', 'name', 'author', 'version', 'description', 'tags', 'min-app']
 # The look: what Omni360's IsLookSetting takes, by prefix.
@@ -79,6 +105,9 @@ def save_index(index):
         for tag in t.get('tags', []):
             counts[tag] = counts.get(tag, 0) + 1
     index['tags'] = [{'tag': k, 'count': v} for k, v in sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))]
+    index['categories'] = [{'id': cid, 'name': name,
+                            'count': sum(1 for t in index['themes'] if t.get('category') == cid)}
+                           for cid, name in CATEGORIES]
     index['themes'].sort(key=lambda t: t['name'].lower())
     index['featured'] = [i for i in index.get('featured', []) if any(t['id'] == i for t in index['themes'])]
     index['updated'] = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')

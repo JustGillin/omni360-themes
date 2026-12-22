@@ -17,9 +17,10 @@ up in Omni360's **Store > Themes**, where you can download it and use it in one 
    Tags are how people find it: its colours, its mood, what it's about.
 3. **Add a screenshot** of Home with your theme on, as `preview.jpg`, if you can. Without one, the store
    shows its wallpaper.
-4. **Zip the theme's folder** and [submit it](../../issues/new?template=submit-theme.yml). Checks run
-   straight away, and a bot comments with what it found. When the maintainer approves it, it's in the
-   store.
+4. **Zip the theme's folder** and [submit it](../../issues/new?template=submit-theme.yml), picking its
+   category: Dashboards (a look based on another console or dashboard), Games, Films and TV, Music, Anime,
+   Art and colour, or Other. Checks run straight away, and a bot comments with what it found. When the
+   maintainer approves it, it's in the store.
 
 To **update** a theme, raise its `version:` and submit it again with its id in "Updating a theme?". Only
 the account that first shared a theme can update it.
@@ -49,9 +50,13 @@ Something wrong with a theme? [Report it](../../issues/new?template=report-theme
 
 ## How it works
 
-- `themes.json` is the store's list: every theme with its details, tags, preview and download. Omni360
-  reads it straight from this repo.
+- `themes.json` is the store's list: every theme with its details, tags, category, preview and download,
+  and `has`: what it brings of its own (`sounds`, `font`, `icons`, `buttons`, `wallpaper`, `pictures`),
+  read from its files when it's published, for the store's filters. Omni360 reads it straight from this
+  repo.
 - Each theme is a Release here (`<id>-v<version>`), its zip the Release's file.
 - `previews/` holds each theme's preview, 512 px wide.
 - `tools/` and `.github/` are the checks and the publishing: a submission is checked on every edit, and
-  `/approve` from the maintainer publishes it. Download counts are refreshed nightly.
+  `/approve` from the maintainer publishes it (`/approve games` puts it in another category than the
+  form's). On a published theme's issue, the maintainer's `/feature` and `/unfeature` add it to the store's
+  Featured or take it out, and `/category <name>` moves it. Download counts are refreshed nightly.

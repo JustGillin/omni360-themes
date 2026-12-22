@@ -24,6 +24,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       ISSUE_BODY: ${{ github.event.issue.body }}
+      COMMENT_BODY: ${{ github.event.comment.body }}
       ISSUE_NUMBER: ${{ github.event.issue.number }}
       SUBMITTER: ${{ github.event.issue.user.login }}
       GITHUB_TOKEN: ${{ github.token }}

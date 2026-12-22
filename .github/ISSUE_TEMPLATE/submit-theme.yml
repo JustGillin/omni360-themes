@@ -16,6 +16,21 @@ body:
       description: Drag the .zip into this box (20 MB at most). To fix something later, edit this issue, delete the old zip's link and drag in the new zip in its place.
     validations:
       required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      description: Where it shows in the Theme Store. Dashboards are looks based on another console or dashboard.
+      options:
+        - Dashboards
+        - Games
+        - Films and TV
+        - Music
+        - Anime
+        - Art and colour
+        - Other
+    validations:
+      required: true
   - type: input
     id: update
     attributes:

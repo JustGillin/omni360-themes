@@ -128,6 +128,17 @@ def main():
                         '%s %s' % (meta['name'], meta['version']), '--notes', notes], check=True,
                        stdout=sys.stderr)
 
+    # Its category: one named after /approve ("/approve games"), else the
+    # form's, else what it was, else Other.
+    words = os.environ.get('COMMENT_BODY', '').split()
+    chosen = ts.category_id(' '.join(words[1:])) if len(words) > 1 else None
+    if chosen is None:
+        import issue
+        chosen = ts.category_id(issue.fields(os.environ.get('ISSUE_BODY', '')).get('category', ''))
+    if chosen is None:
+        chosen = entry.get('category') if entry and entry.get('category') else 'other'
+    paths = [os.path.relpath(os.path.join(d, f), args.clean) for d, _, fs in os.walk(args.clean) for f in fs]
+
     today = datetime.date.today().isoformat()
     new = {
         'id': theme_id,
@@ -137,6 +148,8 @@ def main():
         'version': meta['version'],
         'description': meta.get('description', ''),
         'tags': meta.get('tags', []),
+        'category': chosen,
+        'has': ts.theme_parts(paths),
         'format': meta.get('format', 2),
         'minApp': meta.get('minApp', ''),
         'preview': write_preview(args.clean, meta, theme_id),

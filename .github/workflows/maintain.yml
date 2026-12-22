@@ -1,0 +1,49 @@
+name: Feature or recategorize
+
+# /feature, /unfeature and /category <name> on a published theme's issue,
+# from the repo's owner only: see tools/maintain.py.
+
+on:
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  maintain:
+    if: >-
+      !github.event.issue.pull_request &&
+      contains(github.event.issue.labels.*.name, 'published') &&
+      github.event.comment.user.login == github.repository_owner &&
+      (startsWith(github.event.comment.body, '/feature') ||
+       startsWith(github.event.comment.body, '/unfeature') ||
+       startsWith(github.event.comment.body, '/category'))
+    runs-on: ubuntu-latest
+    env:
+      COMMENT_BODY: ${{ github.event.comment.body }}
+      ISSUE_NUMBER: ${{ github.event.issue.number }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      # main as it is now: runs share the publish group, and wait their turn.
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Change the index
+        run: |
+          if python tools/maintain.py > reply.md; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add themes.json
+            git commit -q -m "$(head -c 200 reply.md | tr -d '*⭐') (#$ISSUE_NUMBER)"
+            for i in 1 2 3; do git push -q && break; git pull -q --rebase; done
+          fi
+          gh issue comment "$ISSUE_NUMBER" --body-file reply.md

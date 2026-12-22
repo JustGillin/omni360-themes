@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-22T14:09:33Z",
+  "updated": "2026-12-22T16:43:37Z",
   "tags": [
     {
       "tag": "minimal",
@@ -150,7 +150,9 @@
       "downloads": 216,
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "issue": 8
+      "issue": 8,
+      "category": "dashboards",
+      "has": []
     },
     {
       "id": "averege-theme",
@@ -169,7 +171,11 @@
       "downloads": 146,
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "issue": 5
+      "issue": 5,
+      "category": "films-tv",
+      "has": [
+        "wallpaper"
+      ]
     },
     {
       "id": "bnswitch",
@@ -197,7 +203,14 @@
       "downloads": 169,
       "added": "2026-12-16",
       "updated": "2026-12-16",
-      "issue": 15
+      "issue": 15,
+      "category": "dashboards",
+      "has": [
+        "sounds",
+        "font",
+        "icons",
+        "wallpaper"
+      ]
     },
     {
       "id": "in-this-moment",
@@ -216,7 +229,11 @@
       "downloads": 133,
       "added": "2026-12-12",
       "updated": "2026-12-12",
-      "issue": 9
+      "issue": 9,
+      "category": "music",
+      "has": [
+        "pictures"
+      ]
     },
     {
       "id": "metro",
@@ -241,7 +258,12 @@
       "downloads": 347,
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "issue": 6
+      "issue": 6,
+      "category": "dashboards",
+      "has": [
+        "sounds",
+        "wallpaper"
+      ]
     },
     {
       "id": "nxe-2008",
@@ -267,7 +289,15 @@
       "downloads": 439,
       "added": "2026-12-04",
       "updated": "2026-12-04",
-      "issue": 3
+      "issue": 3,
+      "category": "dashboards",
+      "has": [
+        "sounds",
+        "font",
+        "icons",
+        "wallpaper",
+        "pictures"
+      ]
     },
     {
       "id": "pssense",
@@ -294,7 +324,14 @@
       "downloads": 672,
       "added": "2026-12-06",
       "updated": "2026-12-14",
-      "issue": 12
+      "issue": 12,
+      "category": "dashboards",
+      "has": [
+        "sounds",
+        "font",
+        "wallpaper",
+        "pictures"
+      ]
     },
     {
       "id": "series-x-s",
@@ -318,7 +355,11 @@
       "downloads": 527,
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "issue": 7
+      "issue": 7,
+      "category": "dashboards",
+      "has": [
+        "sounds"
+      ]
     },
     {
       "id": "vapour-big-picture",
@@ -348,7 +389,50 @@
       "downloads": 219,
       "added": "2026-12-15",
       "updated": "2026-12-15",
-      "issue": 13
+      "issue": 13,
+      "category": "dashboards",
+      "has": [
+        "sounds",
+        "font",
+        "wallpaper"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "dashboards",
+      "name": "Dashboards",
+      "count": 7
+    },
+    {
+      "id": "games",
+      "name": "Games",
+      "count": 0
+    },
+    {
+      "id": "films-tv",
+      "name": "Films and TV",
+      "count": 1
+    },
+    {
+      "id": "music",
+      "name": "Music",
+      "count": 1
+    },
+    {
+      "id": "anime",
+      "name": "Anime",
+      "count": 0
+    },
+    {
+      "id": "art",
+      "name": "Art and colour",
+      "count": 0
+    },
+    {
+      "id": "other",
+      "name": "Other",
+      "count": 0
     }
   ]
 }
