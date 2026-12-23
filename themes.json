@@ -1,9 +1,13 @@
 {
   "format": 1,
-  "updated": "2026-12-22T16:43:37Z",
+  "updated": "2026-12-23T12:27:24Z",
   "tags": [
     {
       "tag": "minimal",
+      "count": 4
+    },
+    {
+      "tag": "green",
       "count": 3
     },
     {
@@ -19,11 +23,11 @@
       "count": 2
     },
     {
-      "tag": "green",
+      "tag": "modern",
       "count": 2
     },
     {
-      "tag": "modern",
+      "tag": "retro",
       "count": 2
     },
     {
@@ -51,11 +55,19 @@
       "count": 1
     },
     {
+      "tag": "crt",
+      "count": 1
+    },
+    {
       "tag": "dashboard",
       "count": 1
     },
     {
       "tag": "experience",
+      "count": 1
+    },
+    {
+      "tag": "fallout",
       "count": 1
     },
     {
@@ -72,6 +84,10 @@
     },
     {
       "tag": "minimalist",
+      "count": 1
+    },
+    {
+      "tag": "monospace",
       "count": 1
     },
     {
@@ -95,6 +111,10 @@
       "count": 1
     },
     {
+      "tag": "pip-boy",
+      "count": 1
+    },
+    {
       "tag": "playstation",
       "count": 1
     },
@@ -107,7 +127,7 @@
       "count": 1
     },
     {
-      "tag": "retro",
+      "tag": "robco",
       "count": 1
     },
     {
@@ -124,6 +144,14 @@
     },
     {
       "tag": "switch-ui",
+      "count": 1
+    },
+    {
+      "tag": "terminal",
+      "count": 1
+    },
+    {
+      "tag": "vault-tec",
       "count": 1
     },
     {
@@ -396,6 +424,42 @@
         "font",
         "wallpaper"
       ]
+    },
+    {
+      "id": "vault-tec",
+      "name": "VAULT-TEC",
+      "author": "Razgriz G99",
+      "owner": "GabrielHSL",
+      "version": "1",
+      "description": "Based on the visual style of Fallout's Pip-Boy and Vault-Tec's RobCo terminals, featuring phosphor-green text on a dark background.",
+      "tags": [
+        "fallout",
+        "pip-boy",
+        "vault-tec",
+        "robco",
+        "terminal",
+        "crt",
+        "retro",
+        "green",
+        "monospace",
+        "minimal"
+      ],
+      "category": "games",
+      "has": [
+        "sounds",
+        "font",
+        "wallpaper"
+      ],
+      "format": 2,
+      "minApp": "0.42.0",
+      "preview": "previews/vault-tec.jpg",
+      "download": "https://github.com/JustGillin/omni360-themes/releases/download/vault-tec-v1/vault-tec.zip",
+      "size": 302986,
+      "sha256": "1847018ff1663c7fb9a5c589bca7a42171328b987b3a8d90240f108b4c350c36",
+      "downloads": 0,
+      "added": "2026-12-23",
+      "updated": "2026-12-23",
+      "issue": 16
     }
   ],
   "categories": [
@@ -407,7 +471,7 @@
     {
       "id": "games",
       "name": "Games",
-      "count": 0
+      "count": 1
     },
     {
       "id": "films-tv",
