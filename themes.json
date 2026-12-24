@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-24T01:03:59Z",
+  "updated": "2026-12-24T01:54:11Z",
   "tags": [
     {
       "tag": "minimal",
@@ -161,6 +161,27 @@
   ],
   "featured": [],
   "themes": [
+    {
+      "id": "adhiie",
+      "name": "ADHIIE",
+      "author": "ADHIIESCREAMO",
+      "owner": "adhiiescreamo7-wq",
+      "version": "1",
+      "description": "",
+      "tags": [],
+      "category": "dashboards",
+      "has": [],
+      "format": 2,
+      "minApp": "0.40.0",
+      "preview": "previews/adhiie.jpg",
+      "download": "https://github.com/JustGillin/omni360-themes/releases/download/adhiie-v1/adhiie.zip",
+      "size": 45887,
+      "sha256": "d7aa108e108d8a0aa265a717e92575710a67ff5b76513c8587c14baadf3fe210",
+      "downloads": 0,
+      "added": "2026-12-24",
+      "updated": "2026-12-24",
+      "issue": 18
+    },
     {
       "id": "aurora",
       "name": "Aurora",
@@ -487,7 +508,7 @@
     {
       "id": "dashboards",
       "name": "Dashboards",
-      "count": 8
+      "count": 9
     },
     {
       "id": "games",
