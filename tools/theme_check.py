@@ -14,6 +14,7 @@ import io
 import json
 import os
 import posixpath
+import re
 import shutil
 import sys
 import wave
@@ -119,6 +120,26 @@ def read_zip(path, report):
             return None
         files[rel] = data
     return files
+
+
+TILE_KEY = re.compile(r'^home-tile-[0-9]+$')
+TILE_PICTURE_FIELDS = (' picture=', ' bg-picture=')
+
+
+def tile_picture_span(line, field):
+    """Where a tile line's picture= or bg-picture= value is, as Omni360's
+    ParseTile reads it (it may have spaces): (start, end), or None."""
+    at = line.find(field)
+    if at < 0:
+        return None
+    start = at + len(field)
+    end = line.find(' bg-picture=', start) if field == ' picture=' else -1
+    label = line.find(' label=', start)
+    if end < 0 or (label >= 0 and label < end):
+        end = label
+    if end < 0:
+        end = len(line)
+    return start, end
 
 
 def find_file(files, folder, name):
@@ -359,6 +380,22 @@ def check_theme(files, args, report):
     # Each image widget has its own picture: home-image-file for the first,
     # home-image-2-file, home-image-3-file... for its copies.
     image_keys = sorted(k for k in look_map if ts.IMAGE_FILE_KEY.match(k))
+    # Each tile's picture and its Picture background's, from Images\ too:
+    # named plainly, as Omni360 0.44 writes them (older ones wrote "Theme/").
+    tile_names = []  # (key, field, name)
+    for key in sorted(k for k in look_map if TILE_KEY.match(k)):
+        for field in TILE_PICTURE_FIELDS:
+            span = tile_picture_span(' ' + look_map[key], field)
+            if span is None:
+                continue
+            line = ' ' + look_map[key]
+            value = line[span[0]:span[1]]
+            if not value:
+                continue
+            plain = value.split('/')[-1]
+            if plain != value:
+                look_map[key] = (line[:span[0]] + plain + line[span[1]:])[1:]
+            tile_names.append((key, field, plain))
     for folder, keys_using, builtins in (('Buttons', ['home-buttons'], ts.BUILTIN_BUTTONS),
                                          ('Icons', ['home-icons'], ts.BUILTIN_ICONS),
                                          ('Images', image_keys, set())):
@@ -372,6 +409,13 @@ def check_theme(files, args, report):
                     report.errors.append('theme.txt uses "%s" for %s, which isn\'t in %s\\.' % (value, key, folder))
                 else:
                     keys.add(k)
+        if folder == 'Images':
+            for key, field, value in tile_names:
+                k = take(folder, value)
+                if k is None:
+                    report.errors.append('%s uses "%s" as a picture, which isn\'t in Images\\.' % (key, value))
+                else:
+                    keys.add(k)
         for k in sorted(keys):
             consumed.add(k)
             base = posixpath.basename(k)
@@ -381,6 +425,12 @@ def check_theme(files, args, report):
                 for key in keys_using:
                     if name_out != base and look_map.get(key) == base:
                         look_map[key] = name_out
+                if folder == 'Images' and name_out != base:
+                    for key, field, value in tile_names:
+                        line = ' ' + look_map[key]
+                        span = tile_picture_span(line, field)
+                        if span is not None and line[span[0]:span[1]] == base:
+                            look_map[key] = (line[:span[0]] + name_out + line[span[1]:])[1:]
                 out_files['%s/%s' % (folder, name_out)] = data
                 images.append(('%s: %s' % (folder[:-1] if folder != 'Images' else 'Image', base), img))
 
