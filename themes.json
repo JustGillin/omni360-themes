@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-24T13:58:10Z",
+  "updated": "2026-12-24T17:03:32Z",
   "tags": [
     {
       "tag": "minimal",
@@ -231,7 +231,7 @@
       "name": "BNSwitch",
       "author": "Razgriz G99",
       "owner": "GabrielHSL",
-      "version": "1",
+      "version": "2",
       "description": "A Nintendo Switch-inspired theme featuring large carousel covers, colorful rounded icons on the bottom bar, and subtle interface sounds that mimic the console's iconic clicks.",
       "tags": [
         "nintendo-switch",
@@ -243,23 +243,23 @@
         "carousel",
         "sound-effects"
       ],
-      "format": 2,
-      "minApp": "0.38.0",
-      "preview": "previews/bnswitch.jpg",
-      "download": "https://github.com/JustGillin/omni360-themes/releases/download/bnswitch-v1/bnswitch.zip",
-      "size": 2092693,
-      "sha256": "23d38cba1d078525c53f801765fef6bddff5a1f68250cad6e0d1fffd62f31633",
-      "downloads": 233,
-      "added": "2026-12-16",
-      "updated": "2026-12-16",
-      "issue": 15,
       "category": "dashboards",
       "has": [
         "sounds",
         "font",
-        "icons",
-        "wallpaper"
-      ]
+        "wallpaper",
+        "pictures"
+      ],
+      "format": 2,
+      "minApp": "0.44.0",
+      "preview": "previews/bnswitch.jpg",
+      "download": "https://github.com/JustGillin/omni360-themes/releases/download/bnswitch-v2/bnswitch.zip",
+      "size": 2090009,
+      "sha256": "b055fe7fc654bc4da373c5c763d4c75adf5a4c60816c380225d7fc66e8da5ec9",
+      "downloads": 233,
+      "added": "2026-12-16",
+      "updated": "2026-12-24",
+      "issue": 15
     },
     {
       "id": "in-this-moment",
