@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-23T13:54:28Z",
+  "updated": "2026-12-24T01:03:59Z",
   "tags": [
     {
       "tag": "minimal",
@@ -460,13 +460,34 @@
       "added": "2026-12-23",
       "updated": "2026-12-23",
       "issue": 16
+    },
+    {
+      "id": "z-omni360",
+      "name": "Z-Omni360",
+      "author": "SavvyOdin437253",
+      "owner": "ZaidWOW",
+      "version": "1",
+      "description": "",
+      "tags": [],
+      "category": "dashboards",
+      "has": [],
+      "format": 2,
+      "minApp": "0.41.0",
+      "preview": "previews/z-omni360.jpg",
+      "download": "https://github.com/JustGillin/omni360-themes/releases/download/z-omni360-v1/z-omni360.zip",
+      "size": 53175,
+      "sha256": "413a1383c732f765befc523631693c547b4dcd90cf9778eec7f2f0f37dedc29e",
+      "downloads": 0,
+      "added": "2026-12-24",
+      "updated": "2026-12-24",
+      "issue": 19
     }
   ],
   "categories": [
     {
       "id": "dashboards",
       "name": "Dashboards",
-      "count": 7
+      "count": 8
     },
     {
       "id": "games",
