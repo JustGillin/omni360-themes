@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-26T13:13:42Z",
+  "updated": "2026-12-26T14:46:28Z",
   "tags": [
     {
       "tag": "minimal",
@@ -208,23 +208,23 @@
       "name": "averege theme",
       "author": "Luka78809812",
       "owner": "luka78880",
-      "version": "1",
+      "version": "2",
       "description": "",
       "tags": [],
-      "format": 2,
-      "minApp": "0.32.0",
-      "preview": "previews/averege-theme.jpg",
-      "download": "https://github.com/JustGillin/omni360-themes/releases/download/averege-theme-v1/averege-theme.zip",
-      "size": 288297,
-      "sha256": "82f5ffb08829908741f0d5a6a1f1075907f874bfa8a9c8c14c7e0a10a65ec7de",
-      "downloads": 159,
-      "added": "2026-12-10",
-      "updated": "2026-12-10",
-      "issue": 5,
       "category": "films-tv",
       "has": [
         "wallpaper"
-      ]
+      ],
+      "format": 2,
+      "minApp": "0.32.0",
+      "preview": "previews/averege-theme.jpg",
+      "download": "https://github.com/JustGillin/omni360-themes/releases/download/averege-theme-v2/averege-theme.zip",
+      "size": 288295,
+      "sha256": "5a1ab258c162dd30e51f5d8d118782694456a3386ca150946f25f18e273d68cc",
+      "downloads": 159,
+      "added": "2026-12-10",
+      "updated": "2026-12-26",
+      "issue": 22
     },
     {
       "id": "bnswitch",
