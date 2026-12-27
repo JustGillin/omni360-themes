@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-26T14:46:28Z",
+  "updated": "2026-12-27T02:06:42Z",
   "tags": [
     {
       "tag": "minimal",
@@ -502,13 +502,37 @@
       "added": "2026-12-24",
       "updated": "2026-12-24",
       "issue": 19
+    },
+    {
+      "id": "z8-vertical",
+      "name": "Z8-Vertical",
+      "author": "SavvyOdin437253",
+      "owner": "ZaidWOW",
+      "version": "1",
+      "description": "",
+      "tags": [],
+      "category": "dashboards",
+      "has": [
+        "font",
+        "pictures"
+      ],
+      "format": 2,
+      "minApp": "0.44.0",
+      "preview": "previews/z8-vertical.jpg",
+      "download": "https://github.com/JustGillin/omni360-themes/releases/download/z8-vertical-v1/z8-vertical.zip",
+      "size": 472791,
+      "sha256": "bff945bce4724da428366347bfbac6fc89828fa8c5f116a6f642853f3c06185e",
+      "downloads": 0,
+      "added": "2026-12-27",
+      "updated": "2026-12-27",
+      "issue": 24
     }
   ],
   "categories": [
     {
       "id": "dashboards",
       "name": "Dashboards",
-      "count": 9
+      "count": 10
     },
     {
       "id": "games",
