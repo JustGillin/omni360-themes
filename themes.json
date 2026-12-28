@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-28T12:28:54Z",
+  "updated": "2026-12-28T14:00:23Z",
   "tags": [
     {
       "tag": "minimal",
@@ -260,6 +260,30 @@
       "added": "2026-12-16",
       "updated": "2026-12-24",
       "issue": 15
+    },
+    {
+      "id": "flow360",
+      "name": "Flow360",
+      "author": "Steve",
+      "owner": "Stitch3010",
+      "version": "1",
+      "description": "",
+      "tags": [],
+      "category": "art",
+      "has": [
+        "wallpaper",
+        "pictures"
+      ],
+      "format": 2,
+      "minApp": "0.45.0",
+      "preview": "previews/flow360.jpg",
+      "download": "https://github.com/JustGillin/omni360-themes/releases/download/flow360-v1/flow360.zip",
+      "size": 477232,
+      "sha256": "81aa8291d28dbc46fe2ac54e5490f167466a70dc65fce6e463abaf6b5e76be6a",
+      "downloads": 0,
+      "added": "2026-12-28",
+      "updated": "2026-12-28",
+      "issue": 29
     },
     {
       "id": "g-h",
@@ -578,7 +602,7 @@
     {
       "id": "art",
       "name": "Art and colour",
-      "count": 0
+      "count": 1
     },
     {
       "id": "other",
