@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-27T13:25:49Z",
+  "updated": "2026-12-28T12:28:54Z",
   "tags": [
     {
       "tag": "minimal",
@@ -260,6 +260,27 @@
       "added": "2026-12-16",
       "updated": "2026-12-24",
       "issue": 15
+    },
+    {
+      "id": "g-h",
+      "name": "G||H",
+      "author": "BiellG",
+      "owner": "GabrielHoland",
+      "version": "1",
+      "description": "",
+      "tags": [],
+      "category": "dashboards",
+      "has": [],
+      "format": 2,
+      "minApp": "0.44.0",
+      "preview": "previews/g-h.jpg",
+      "download": "https://github.com/JustGillin/omni360-themes/releases/download/g-h-v1/g-h.zip",
+      "size": 59903,
+      "sha256": "eaa19df7f3eaf93300255f0abd723c20727f14e13836bb11aa951c32ca8e6e41",
+      "downloads": 0,
+      "added": "2026-12-28",
+      "updated": "2026-12-28",
+      "issue": 25
     },
     {
       "id": "in-this-moment",
@@ -532,7 +553,7 @@
     {
       "id": "dashboards",
       "name": "Dashboards",
-      "count": 10
+      "count": 11
     },
     {
       "id": "games",
