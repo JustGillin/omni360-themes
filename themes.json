@@ -1,13 +1,21 @@
 {
   "format": 1,
-  "updated": "2026-12-29T04:05:31Z",
+  "updated": "2026-12-29T04:06:29Z",
   "tags": [
+    {
+      "tag": "green",
+      "count": 4
+    },
     {
       "tag": "minimal",
       "count": 4
     },
     {
-      "tag": "green",
+      "tag": "dark",
+      "count": 3
+    },
+    {
+      "tag": "modern",
       "count": 3
     },
     {
@@ -16,14 +24,6 @@
     },
     {
       "tag": "custom sounds",
-      "count": 2
-    },
-    {
-      "tag": "dark",
-      "count": 2
-    },
-    {
-      "tag": "modern",
       "count": 2
     },
     {
@@ -360,6 +360,34 @@
       ]
     },
     {
+      "id": "metro-2027",
+      "name": "Metro 2027",
+      "author": "Steve",
+      "owner": "Stitch3010",
+      "version": "1",
+      "description": "Dark, rounded, translucent take on the Metro layout.",
+      "tags": [
+        "dark",
+        "green",
+        "modern"
+      ],
+      "category": "dashboards",
+      "has": [
+        "font",
+        "wallpaper"
+      ],
+      "format": 2,
+      "minApp": "0.45.0",
+      "preview": "previews/metro-2027.jpg",
+      "download": "https://github.com/JustGillin/omni360-themes/releases/download/metro-2027-v1/metro-2027.zip",
+      "size": 153277,
+      "sha256": "ee35a9b890111b4c46e275a815d3109143987e71b8afe9d57a8014ee797c6c18",
+      "downloads": 0,
+      "added": "2026-12-29",
+      "updated": "2026-12-29",
+      "issue": 31
+    },
+    {
       "id": "new-metro-2026",
       "name": "New Metro 2026",
       "author": "Steve",
@@ -601,7 +629,7 @@
     {
       "id": "dashboards",
       "name": "Dashboards",
-      "count": 12
+      "count": 13
     },
     {
       "id": "games",
