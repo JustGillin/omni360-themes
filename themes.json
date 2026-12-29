@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-28T16:47:06Z",
+  "updated": "2026-12-29T04:05:31Z",
   "tags": [
     {
       "tag": "minimal",
@@ -360,6 +360,30 @@
       ]
     },
     {
+      "id": "new-metro-2026",
+      "name": "New Metro 2026",
+      "author": "Steve",
+      "owner": "Stitch3010",
+      "version": "1",
+      "description": "",
+      "tags": [],
+      "category": "dashboards",
+      "has": [
+        "font",
+        "wallpaper"
+      ],
+      "format": 2,
+      "minApp": "0.45.0",
+      "preview": "previews/new-metro-2026.jpg",
+      "download": "https://github.com/JustGillin/omni360-themes/releases/download/new-metro-2026-v1/new-metro-2026.zip",
+      "size": 285815,
+      "sha256": "d83bdb5644180fb05654ff54179cf6cb15900c21d2dcdc8a41f3256b3dc6dd97",
+      "downloads": 0,
+      "added": "2026-12-29",
+      "updated": "2026-12-29",
+      "issue": 30
+    },
+    {
       "id": "nxe-2008",
       "name": "NXE (2008)",
       "author": "JustGillin",
@@ -577,7 +601,7 @@
     {
       "id": "dashboards",
       "name": "Dashboards",
-      "count": 11
+      "count": 12
     },
     {
       "id": "games",
