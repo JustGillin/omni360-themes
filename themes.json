@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-29T15:05:53Z",
+  "updated": "2026-12-30T12:40:37Z",
   "tags": [
     {
       "tag": "green",
@@ -412,6 +412,29 @@
       "issue": 30
     },
     {
+      "id": "new-series-x-s-2026",
+      "name": "New Series X/S | 2026",
+      "author": "Abolfazl0088",
+      "owner": "abolfazl008888918-cmd",
+      "version": "1",
+      "description": "",
+      "tags": [],
+      "category": "dashboards",
+      "has": [
+        "pictures"
+      ],
+      "format": 2,
+      "minApp": "0.45.0",
+      "preview": "previews/new-series-x-s-2026.jpg",
+      "download": "https://github.com/JustGillin/omni360-themes/releases/download/new-series-x-s-2026-v1/new-series-x-s-2026.zip",
+      "size": 3233059,
+      "sha256": "c3fb977b2610e28d1e2e7673f11f98e1184a194d5812e6a11195561bb7f04250",
+      "downloads": 0,
+      "added": "2026-12-30",
+      "updated": "2026-12-30",
+      "issue": 33
+    },
+    {
       "id": "nxe-2008",
       "name": "NXE (2008)",
       "author": "JustGillin",
@@ -629,7 +652,7 @@
     {
       "id": "dashboards",
       "name": "Dashboards",
-      "count": 13
+      "count": 14
     },
     {
       "id": "games",
