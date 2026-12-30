@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-30T14:25:49Z",
+  "updated": "2026-12-30T18:18:03Z",
   "tags": [
     {
       "tag": "green",
@@ -305,6 +305,31 @@
       "added": "2026-12-28",
       "updated": "2026-12-28",
       "issue": 25
+    },
+    {
+      "id": "horizon-flow",
+      "name": "Horizon Flow",
+      "author": "Modder",
+      "owner": "lazydolphin42",
+      "version": "1",
+      "description": "",
+      "tags": [],
+      "category": "dashboards",
+      "has": [
+        "sounds",
+        "font",
+        "pictures"
+      ],
+      "format": 2,
+      "minApp": "0.47.1",
+      "preview": "previews/horizon-flow.jpg",
+      "download": "https://github.com/JustGillin/omni360-themes/releases/download/horizon-flow-v1/horizon-flow.zip",
+      "size": 436271,
+      "sha256": "b668b4b8f9023ef70950328ecdf2f7006818263d4fd65b1d9b4c5e2385c84318",
+      "downloads": 0,
+      "added": "2026-12-30",
+      "updated": "2026-12-30",
+      "issue": 35
     },
     {
       "id": "in-this-moment",
@@ -652,7 +677,7 @@
     {
       "id": "dashboards",
       "name": "Dashboards",
-      "count": 14
+      "count": 15
     },
     {
       "id": "games",
