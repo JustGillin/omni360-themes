@@ -30,8 +30,8 @@ the account that first shared a theme can update it.
 - `theme.txt`, and optionally `preview.jpg`.
 - `Wallpapers\` - JPEG or PNG. Bigger than 1920x1080 is made smaller; BMPs are saved as JPEG.
 - `Fonts\` - TrueType (`.ttf`) that's free to share.
-- `Sounds\<set>\` - 16-bit PCM WAV, under 10 seconds: `move`, `select`, `back`, `page`, `open`, `toast`,
-  `error`, `startup`.
+- `Sounds\<set>\` - 16-bit PCM WAV, up to 2 seconds (6 for the longest moments): `move`, `select`, `back` and
+  any of the others [the themes guide](https://github.com/JustGillin/omni360/blob/master/docs/themes.md#sounds) lists.
 - `Buttons\`, `Icons\`, `Images\` - PNG or JPEG, 512 px a side at most.
 - 20 MB in all, 8 MB for any one file.
 

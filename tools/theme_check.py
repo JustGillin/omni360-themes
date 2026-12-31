@@ -32,8 +32,14 @@ WALLPAPER_MAX = (1920, 1080)
 SMALL_MAX = 512                   # the console's limit for Images, Buttons, Icons
 PREVIEW_MAX_W = 1280
 REVIEW_W = 480
-SOUND_NAMES = {'move', 'select', 'back', 'page', 'open', 'toast', 'error', 'startup'}
-SOUND_MAX_SECONDS = 10.0
+# Omni360's kSounds (src/UiSound.cpp): every name it plays, and the longest it takes.
+SOUND_NAMES = {'move', 'select', 'back', 'edge', 'tab', 'adjust', 'page', 'on', 'off', 'mark', 'unmark', 'denied',
+               'open', 'close', 'game', 'game-close', 'zoom-out', 'zoom-in', 'grab', 'drop', 'delete', 'toast',
+               'success', 'error', 'warning', 'connect', 'disconnect', 'queued', 'ready', 'startup', 'welcome',
+               'launch', 'sleep', 'shutdown'}
+SOUND_MAX_SECONDS = 2.0
+SOUND_LONG = {'ready', 'startup', 'welcome', 'launch', 'sleep', 'shutdown'}
+SOUND_LONG_MAX_SECONDS = 6.0
 IMAGE_EXT = {'.jpg', '.jpeg', '.png'}
 NSFW_CLASSES = {'FEMALE_BREAST_EXPOSED', 'FEMALE_GENITALIA_EXPOSED', 'MALE_GENITALIA_EXPOSED', 'ANUS_EXPOSED',
                 'BUTTOCKS_EXPOSED'}
@@ -186,8 +192,10 @@ def check_wav(data, label, report):
     if not ok:
         report.errors.append('%s must be 16-bit PCM, mono or stereo.' % label)
         return False
-    if seconds > SOUND_MAX_SECONDS:
-        report.errors.append('%s is %.1f s long; sounds must be under %d s.' % (label, seconds, SOUND_MAX_SECONDS))
+    stem = posixpath.splitext(label.replace('\\', '/').rsplit('/', 1)[-1])[0].lower()
+    longest = SOUND_LONG_MAX_SECONDS if stem in SOUND_LONG else SOUND_MAX_SECONDS
+    if seconds > longest:
+        report.errors.append('%s is %.1f s long; Omni360 plays that one only up to %d s.' % (label, seconds, longest))
         return False
     return True
 

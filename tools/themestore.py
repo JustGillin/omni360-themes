@@ -51,7 +51,7 @@ DROP_KEYS = {'home-view', 'theme-name', 'theme-folder', 'store-id', 'store-versi
 BUILTIN_FONTS = {'selawik', 'open-sans', 'space-grotesk', 'barlow', 'titillium-web', 'chakra-petch'}
 BUILTIN_BUTTONS = {'flat', 'jewel', 'original-xbox', 'design'}
 BUILTIN_ICONS = {'outline', 'filled', 'original-xbox'}
-BUILTIN_SOUNDS = {'soft', 'click', 'classic'}
+BUILTIN_SOUNDS = {'glass', 'felt', 'deep', 'soft', 'ticks', 'click', 'classic'}
 
 # One spelling for words people write two ways: Canadian wins.
 TAG_SPELLINGS = {'gray': 'grey', 'color': 'colour', 'colors': 'colours', 'colorful': 'colourful',
