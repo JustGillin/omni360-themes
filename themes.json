@@ -1,7 +1,11 @@
 {
   "format": 1,
-  "updated": "2026-12-31T14:38:10Z",
+  "updated": "2027-01-01T02:35:46Z",
   "tags": [
+    {
+      "tag": "dark",
+      "count": 4
+    },
     {
       "tag": "green",
       "count": 4
@@ -11,7 +15,11 @@
       "count": 4
     },
     {
-      "tag": "dark",
+      "tag": "custom font",
+      "count": 3
+    },
+    {
+      "tag": "custom sounds",
       "count": 3
     },
     {
@@ -19,15 +27,19 @@
       "count": 3
     },
     {
-      "tag": "custom font",
-      "count": 2
-    },
-    {
-      "tag": "custom sounds",
-      "count": 2
-    },
-    {
       "tag": "retro",
+      "count": 3
+    },
+    {
+      "tag": "blue",
+      "count": 2
+    },
+    {
+      "tag": "gaming",
+      "count": 2
+    },
+    {
+      "tag": "terminal",
       "count": 2
     },
     {
@@ -36,10 +48,6 @@
     },
     {
       "tag": "big picture",
-      "count": 1
-    },
-    {
-      "tag": "blue",
       "count": 1
     },
     {
@@ -68,10 +76,6 @@
     },
     {
       "tag": "fallout",
-      "count": 1
-    },
-    {
-      "tag": "gaming",
       "count": 1
     },
     {
@@ -107,11 +111,19 @@
       "count": 1
     },
     {
+      "tag": "orange",
+      "count": 1
+    },
+    {
       "tag": "pc",
       "count": 1
     },
     {
       "tag": "pip-boy",
+      "count": 1
+    },
+    {
+      "tag": "pixel art",
       "count": 1
     },
     {
@@ -147,7 +159,7 @@
       "count": 1
     },
     {
-      "tag": "terminal",
+      "tag": "techdweeb",
       "count": 1
     },
     {
@@ -556,6 +568,43 @@
       ]
     },
     {
+      "id": "techdweeb",
+      "name": "TechDweeb",
+      "author": "js1inSD",
+      "owner": "js1inSD",
+      "version": "1",
+      "description": "Mom's-basement pixel theme in Orange Stuff (Blue Goo alternate). Art: TechDweeb; ES build: Ant (Anthony Caccese); sounds: Roetaka; fonts: Roberto Mocci, Jason Kottke. CC-BY-NC-SA 2.0.",
+      "tags": [
+        "techdweeb",
+        "retro",
+        "pixel art",
+        "orange",
+        "blue",
+        "dark",
+        "terminal",
+        "gaming",
+        "custom font",
+        "custom sounds"
+      ],
+      "category": "games",
+      "has": [
+        "sounds",
+        "font",
+        "wallpaper",
+        "pictures"
+      ],
+      "format": 2,
+      "minApp": "0.45.0",
+      "preview": "previews/techdweeb.jpg",
+      "download": "https://github.com/JustGillin/omni360-themes/releases/download/techdweeb-v1/techdweeb.zip",
+      "size": 1450073,
+      "sha256": "68aac01ad3c9f97b512731a887e8e219c9be9300a0b7fe2c44d43493ae3742ca",
+      "downloads": 0,
+      "added": "2027-01-01",
+      "updated": "2027-01-01",
+      "issue": 37
+    },
+    {
       "id": "vapour-big-picture",
       "name": "Vapour Big Picture",
       "author": "Mircea182",
@@ -682,7 +731,7 @@
     {
       "id": "games",
       "name": "Games",
-      "count": 1
+      "count": 2
     },
     {
       "id": "films-tv",
