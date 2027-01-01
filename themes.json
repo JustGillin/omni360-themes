@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2027-01-01T15:01:29Z",
+  "updated": "2027-01-01T19:14:31Z",
   "tags": [
     {
       "tag": "dark",
@@ -173,6 +173,31 @@
   ],
   "featured": [],
   "themes": [
+    {
+      "id": "aas",
+      "name": "AAS",
+      "author": "Gudstigio",
+      "owner": "gudstigio",
+      "version": "1",
+      "description": "",
+      "tags": [],
+      "category": "other",
+      "has": [
+        "sounds",
+        "font",
+        "pictures"
+      ],
+      "format": 2,
+      "minApp": "0.49.0",
+      "preview": "previews/aas.jpg",
+      "download": "https://github.com/JustGillin/omni360-themes/releases/download/aas-v1/aas.zip",
+      "size": 1250047,
+      "sha256": "6fa897ab569766ae52747a6cce92e97eaad5312929bf7de4cc6358772fc9cefb",
+      "downloads": 0,
+      "added": "2027-01-01",
+      "updated": "2027-01-01",
+      "issue": 38
+    },
     {
       "id": "adhiie",
       "name": "ADHIIE",
@@ -756,7 +781,7 @@
     {
       "id": "other",
       "name": "Other",
-      "count": 0
+      "count": 1
     }
   ]
 }
